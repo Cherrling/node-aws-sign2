@@ -6,7 +6,7 @@ Uploaders: Srushti Chaudhari <asrushti19.debian@gmail.com>,
            Pirate Praveen <praveen@debian.org>
 Build-Depends: debhelper-compat (= 13)
  , dh-sequence-nodejs
-Standards-Version: 4.6.0
+Standards-Version: 4.6.1
 Vcs-Browser: https://salsa.debian.org/js-team/node-aws-sign2
 Vcs-Git: https://salsa.debian.org/js-team/node-aws-sign2.git
 Homepage: https://github.com/mikeal/aws-sign
